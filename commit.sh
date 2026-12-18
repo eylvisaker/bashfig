@@ -3,8 +3,8 @@
 # Change to script's directory.
 cd "$(dirname "$0")"
 
-cp ~/.bashrc bashrc
-cp ~/.vimrc vimrc
+cp ~/.bashfig/bashrc bashrc
+cp ~/.bashfig/vimrc vimrc
 
 git add bashrc vimrc
 git add commit.sh install.sh pull.sh uninstall.sh

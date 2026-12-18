@@ -20,6 +20,11 @@ cd ~/bashfig
 source ~/.bashrc
 ````
 
+The installer copies the settings to `~/.bashfig/bashrc` and `~/.bashfig/vimrc` and appends a
+small marked block to `~/.bashrc` and `~/.vimrc` that sources them; your existing settings are
+left in place. Running `./install.sh` again reinstalls cleanly (it uninstalls first), and it
+also migrates older versions of bashfig that overwrote `~/.bashrc`.
+
 To uninstall:
 ````
 cd ~/bashfig

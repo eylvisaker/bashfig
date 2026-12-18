@@ -1,13 +1,5 @@
 #!/bin/bash
 
-if [ -f ~/.bashfig/system/.bashrc ]; then
-	source ~/.bashfig/system/.bashrc
-fi
-
-if [ -f .machine_profile ]; then
-	source .machine_profile
-fi
-
 export PATH=$PATH:~/.local/bin
 
 # Set the colors for ls
